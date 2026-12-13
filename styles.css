@@ -91,7 +91,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .badge{position:absolute;inset-block-start:10px;inset-inline-start:10px;font-size:.7rem;padding:5px 10px;border-radius:999px;background:rgba(10,11,13,.72);border:1px solid var(--line-2);backdrop-filter:blur(6px);color:var(--ink)}
 .chip{position:absolute;transform:translate(-50%,-50%);font-size:.7rem;line-height:1.35;padding:6px 10px;border-radius:10px;background:rgba(10,11,13,.86);border:1px solid rgba(255,90,43,.5);color:#FFD9CC;max-width:46%;text-align:center;backdrop-filter:blur(4px);transition:opacity .3s}
 .chip[hidden]{display:none}
-.shot-credit{font-size:.62rem;color:var(--ink-3);line-height:1.4;min-height:1.4em}
+.shot-credit{font-size:.62rem;color:var(--ink-3);line-height:1.4;min-height:1.4em;text-wrap:balance}
 .shot-credit a{text-decoration:underline;text-decoration-color:rgba(255,255,255,.25)}
 
 .stage__card{border-top:1px solid var(--line);padding-top:8px}
@@ -205,7 +205,7 @@ body.is-locked{overflow:hidden}
   .card__title{font-size:1.2rem}
   .card__line{font-size:.96rem}
   .card__notes{grid-template-columns:1fr 1fr}
-  .step{min-height:64vh;padding:26px 22px}
+  .step{min-height:auto;padding:24px 22px;align-items:flex-start}
   .step__num{font-size:3rem}
   .step__title{font-size:1.26rem}
   .step__line{font-size:1rem}
