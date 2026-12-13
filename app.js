@@ -6,24 +6,24 @@
   /* Per-step overlay: coordinates are % of the photo frame.
      focus:[x,y,radiusPercentOfWidth]; the arrow is drawn from the chip to the focus. */
   const META = [
-    { focus: [48, 41, 19], chip: { t: 'إيد قدام · ركبتين مرنتين', x: 21, y: 15 },
-      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(01).jpg' },
-    { focus: [44, 44, 18], chip: { t: 'الورك نزل · الظهر مستقيم', x: 21, y: 15 },
-      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(02).jpg' },
-    { focus: [44, 44, 18], chip: { t: 'الرأس جانب الورك', x: 21, y: 15 },
-      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(03).jpg' },
-    { focus: [48, 40, 17], chip: { t: 'صدرك على فخذه', x: 21, y: 14 },
-      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(04).jpg' },
-    { focus: [46, 50, 18], chip: { t: 'دفع من الأرض · لقدام', x: 21, y: 15 },
-      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(05).jpg' },
-    { focus: [48, 48, 18], chip: { t: 'وزنك عليه، مش على إيديك', x: 21, y: 15 },
-      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(06).jpg' }
+    { focus: [46, 25, 14], chip: { t: 'إيدك على رقبته ودراعه', x: 64, y: 86 },
+      credit: 'مانوكيان × Oscar Wood — أثينا ٢٠٠٤ · تصوير Tim Hipps / U.S. Army · رخصة CC BY 2.0',
+      href: 'https://commons.wikimedia.org/wiki/File:Mkhitar_Manukyan_vs_Oscar_Wood_Athens_2004b.jpg' },
+    { focus: [62, 42, 16], chip: { t: 'دراعيك حوالين وسطه', x: 64, y: 86 },
+      credit: 'مانوكيان × Oscar Wood — أثينا ٢٠٠٤ · تصوير Tim Hipps / U.S. Army · رخصة CC BY 2.0',
+      href: 'https://commons.wikimedia.org/wiki/File:Mkhitar_Manukyan_vs_Oscar_Wood_Athens_2004.jpg' },
+    { focus: [55, 52, 14], chip: { t: 'ارفع من وركك', x: 64, y: 86 },
+      credit: 'مانوكيان × Oscar Wood — أثينا ٢٠٠٤ · تصوير Tim Hipps / U.S. Army · رخصة CC BY 2.0',
+      href: 'https://commons.wikimedia.org/wiki/File:Mkhitar_Manukyan_vs_Oscar_Wood_Athens_2004e.jpg' },
+    { focus: [42, 45, 17], chip: { t: 'خليه أفقي وانت واقف', x: 64, y: 86 },
+      credit: 'مانوكيان × Oscar Wood — أثينا ٢٠٠٤ · تصوير Tim Hipps / U.S. Army · رخصة CC BY 2.0',
+      href: 'https://commons.wikimedia.org/wiki/File:Mkhitar_Manukyan_vs_Oscar_Wood_Athens_2004d.jpg' },
+    { focus: [48, 52, 16], chip: { t: 'لف بوسطك وإنت بتنزّل', x: 64, y: 86 },
+      credit: 'مانوكيان × Oscar Wood — أثينا ٢٠٠٤ · تصوير Tim Hipps / U.S. Army · رخصة CC BY 2.0',
+      href: 'https://commons.wikimedia.org/wiki/File:Mkhitar_Manukyan_vs_Oscar_Wood_Athens_2004f.jpg' },
+    { focus: [55, 50, 16], chip: { t: 'وزنك عليه مش على إيديك', x: 64, y: 86 },
+      credit: 'مانوكيان × Oscar Wood — أثينا ٢٠٠٤ · تصوير Tim Hipps / U.S. Army · رخصة CC BY 2.0',
+      href: 'https://commons.wikimedia.org/wiki/File:Mkhitar_Manukyan_vs_Oscar_Wood_Athens_2004c.jpg' }
   ];
 
   const NS = 'http://www.w3.org/2000/svg';
