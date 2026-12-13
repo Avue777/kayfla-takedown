@@ -4,26 +4,26 @@
   const AR = ['١', '٢', '٣', '٤', '٥', '٦'];
 
   /* Per-step overlay: coordinates are % of the photo frame.
-     focus:[x,y,radiusPercentOfWidth]  arrows:[[x1,y1,cx,cy,x2,y2], ...] */
+     focus:[x,y,radiusPercentOfWidth]; the arrow is drawn from the chip to the focus. */
   const META = [
-    { focus: [46, 44, 19], arrows: [[28, 21, 38, 30, 44, 36]], chip: { t: 'إيد قدام · ركبتين مرنتين', x: 21, y: 15 },
+    { focus: [48, 41, 19], chip: { t: 'إيد قدام · ركبتين مرنتين', x: 21, y: 15 },
       credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Gold_Medal_Match_Wrestling_ARG-CUB_YOG18_13-10-2018_(02).jpg' },
-    { focus: [44, 44, 18], arrows: [[28, 21, 38, 32, 46, 38]], chip: { t: 'الورك نزل · الظهر مستقيم', x: 21, y: 15 },
+      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(01).jpg' },
+    { focus: [44, 44, 18], chip: { t: 'الورك نزل · الظهر مستقيم', x: 21, y: 15 },
       credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Single-Leg_Takedown_(8111417907).jpg' },
-    { focus: [44, 44, 18], arrows: [[28, 21, 38, 32, 46, 38]], chip: { t: 'الرأس جانب الورك', x: 21, y: 15 },
+      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(02).jpg' },
+    { focus: [44, 44, 18], chip: { t: 'الرأس جانب الورك', x: 21, y: 15 },
       credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:USMC-12793.jpg' },
-    { focus: [48, 40, 17], arrows: [[28, 20, 38, 28, 46, 34]], chip: { t: 'صدرك على فخذه', x: 21, y: 14 },
+      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(03).jpg' },
+    { focus: [48, 40, 17], chip: { t: 'صدرك على فخذه', x: 21, y: 14 },
       credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:US_Navy_080805-N-3289C-230_Sgt._Alfredo_Alvarez_demonstrates_a_takedown_technique.jpg' },
-    { focus: [46, 50, 18], arrows: [[28, 21, 34, 36, 40, 50]], chip: { t: 'دفع من الأرض · لقدام', x: 21, y: 15 },
+      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(04).jpg' },
+    { focus: [46, 50, 18], chip: { t: 'دفع من الأرض · لقدام', x: 21, y: 15 },
       credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Takedown.jpg' },
-    { focus: [48, 48, 18], arrows: [[28, 21, 38, 34, 46, 44]], chip: { t: 'وزنك عليه، مش على إيديك', x: 21, y: 15 },
+      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(05).jpg' },
+    { focus: [48, 48, 18], chip: { t: 'وزنك عليه، مش على إيديك', x: 21, y: 15 },
       credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
-      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(07).jpg' }
+      href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(06).jpg' }
   ];
 
   const NS = 'http://www.w3.org/2000/svg';
@@ -75,7 +75,15 @@
     const py = (v) => (v / 100) * h;
 
     arrowsG.textContent = '';
-    m.arrows.forEach((a, i) => {
+    const fx = m.focus[0], fy = m.focus[1], cx0 = m.chip.x, cy0 = m.chip.y;
+    const dx = fx - cx0, dy = fy - cy0;
+    const computed = [[
+      cx0 + dx * 0.24, cy0 + dy * 0.30,
+      cx0 + dx * 0.55 + 3, cy0 + dy * 0.55 - 4,
+      fx - dx * 0.07, fy - dy * 0.08
+    ]];
+    const arrows = m.arrows && m.arrows.length ? m.arrows : computed;
+    arrows.forEach((a, i) => {
       const path = document.createElementNS(NS, 'path');
       path.setAttribute('d', `M ${px(a[0])} ${py(a[1])} Q ${px(a[2])} ${py(a[3])} ${px(a[4])} ${py(a[5])}`);
       path.setAttribute('fill', 'none');
@@ -282,10 +290,11 @@
   const RING = 326.7;
   let drill = { running: false, elapsed: 0, last: 0, done: false };
 
-  function openDrill() { drillEl.hidden = false; resetDrill(); drillStartBtn.focus({ preventScroll: true }); }
+  function openDrill() { drillEl.hidden = false; document.body.classList.add('is-locked'); resetDrill(); drillStartBtn.focus({ preventScroll: true }); }
   function closeDrill() {
     if (!drillEl || drillEl.hidden) return;
     drillEl.hidden = true;
+    document.body.classList.remove('is-locked');
     drill.running = false;
     state.mode = 'scroll';
     state.target = scrollProgress();
