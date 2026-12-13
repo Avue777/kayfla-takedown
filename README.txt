@@ -15,10 +15,9 @@
 
 باراميترات للتجربة فقط (مش جزء من التصميم): ?p=0..5 يثبّت خطوة، ?grid=1 يعرض شبكة، ?stage=1 يخفي الهيرو.
 
-التراخيص (كلها حرة، مكتوبة في الصفحة نفسها تحت كل لقطة وفي قسم المصادر):
-  Single-Leg Takedown — Chris Hunkeler — CC BY-SA 2.0
-  Takedown — Michael Gerstl — CC BY-SA 2.0
-  US Navy 080805-N-3289C-230 — U.S. Navy — Public domain
-  USMC-12793 — U.S. Marine Corps — Public domain
-  Youth Olympic Games 2018 freestyle (73 kg gold & bronze) — Mauricio V. Genta — CC BY-SA 4.0
+التراخيص (مصدر واحد، مكتوبة في الصفحة نفسها تحت كل لقطة وفي قسم المصادر):
+  كل اللقطات الستة: Women's Freestyle 73kg Bronze Medal Match Wrestling JPN-BLR
+  YOG18 13-10-2018 (01)-(06) — Mauricio V. Genta — CC BY-SA 4.0
+  المصدر: https://commons.wikimedia.org/wiki/Category:Wrestling_at_the_2018_Summer_Youth_Olympics
+  الرخصة: https://creativecommons.org/licenses/by-sa/4.0/
   اللقطات اتقصّت وأُضيف عليها أسهم وتعليقات (شرط CC BY-SA).

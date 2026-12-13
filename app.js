@@ -6,23 +6,23 @@
   /* Per-step overlay: coordinates are % of the photo frame.
      focus:[x,y,radiusPercentOfWidth]  arrows:[[x1,y1,cx,cy,x2,y2], ...] */
   const META = [
-    { focus: [46, 46, 17], arrows: [[64, 26, 55, 36, 49, 42]], chip: { t: 'إيد قدام · ركبتين مرنتين', x: 74, y: 20 },
-      credit: 'أولمبياد الشباب ٢٠١٨ · Mauricio V. Genta · CC BY-SA 4.0',
+    { focus: [46, 44, 19], arrows: [[28, 21, 38, 30, 44, 36]], chip: { t: 'إيد قدام · ركبتين مرنتين', x: 21, y: 15 },
+      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
       href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Gold_Medal_Match_Wrestling_ARG-CUB_YOG18_13-10-2018_(02).jpg' },
-    { focus: [40, 50, 19], arrows: [[66, 26, 56, 40, 44, 48]], chip: { t: 'الورك نزل · الظهر مستقيم', x: 74, y: 20 },
-      credit: 'Chris Hunkeler · CC BY-SA 2.0',
+    { focus: [44, 44, 18], arrows: [[28, 21, 38, 32, 46, 38]], chip: { t: 'الورك نزل · الظهر مستقيم', x: 21, y: 15 },
+      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
       href: 'https://commons.wikimedia.org/wiki/File:Single-Leg_Takedown_(8111417907).jpg' },
-    { focus: [47, 48, 18], arrows: [[66, 24, 57, 36, 50, 43]], chip: { t: 'الرأس جانب الورك', x: 78, y: 18 },
-      credit: 'تدريب مارينز أمريكيين · Public domain (USMC)',
+    { focus: [44, 44, 18], arrows: [[28, 21, 38, 32, 46, 38]], chip: { t: 'الرأس جانب الورك', x: 21, y: 15 },
+      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
       href: 'https://commons.wikimedia.org/wiki/File:USMC-12793.jpg' },
-    { focus: [35, 57, 16], arrows: [[56, 26, 44, 44, 36, 56]], chip: { t: 'دراعين مقفولين على الفخذ', x: 70, y: 20 },
-      credit: 'عرض تدريبي · U.S. Navy · Public domain',
+    { focus: [48, 40, 17], arrows: [[28, 20, 38, 28, 46, 34]], chip: { t: 'صدرك على فخذه', x: 21, y: 14 },
+      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
       href: 'https://commons.wikimedia.org/wiki/File:US_Navy_080805-N-3289C-230_Sgt._Alfredo_Alvarez_demonstrates_a_takedown_technique.jpg' },
-    { focus: [46, 45, 18], arrows: [[26, 84, 36, 66, 44, 50]], chip: { t: 'دفع من الأرض · لقدام', x: 24, y: 90 },
-      credit: 'Michael Gerstl · CC BY-SA 2.0',
+    { focus: [46, 50, 18], arrows: [[28, 21, 34, 36, 40, 50]], chip: { t: 'دفع من الأرض · لقدام', x: 21, y: 15 },
+      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
       href: 'https://commons.wikimedia.org/wiki/File:Takedown.jpg' },
-    { focus: [46, 50, 18], arrows: [[70, 28, 60, 40, 50, 50]], chip: { t: 'وزنك عليه، مش على إيديك', x: 76, y: 20 },
-      credit: 'أولمبياد الشباب ٢٠١٨ · Mauricio V. Genta · CC BY-SA 4.0',
+    { focus: [48, 48, 18], arrows: [[28, 21, 38, 34, 46, 44]], chip: { t: 'وزنك عليه، مش على إيديك', x: 21, y: 15 },
+      credit: 'لقطة من مباراة برونزية ٧٣ كجم — أولمبياد الشباب ٢٠١٨ · تصوير Mauricio V. Genta · رخصة CC BY-SA 4.0',
       href: 'https://commons.wikimedia.org/wiki/File:Women%27s_Freestyle_73kg_Bronze_Medal_Match_Wrestling_JPN-BLR_YOG18_13-10-2018_(07).jpg' }
   ];
 
@@ -348,7 +348,7 @@
   if (PARAMS.has('drill')) openDrill();
   if (PARAMS.has('goto')) {
     const target = document.getElementById(PARAMS.get('goto'));
-    if (target) requestAnimationFrame(() => target.scrollIntoView({ behavior: 'auto', block: 'start' }));
+    if (target) setTimeout(() => target.scrollIntoView({ behavior: 'auto', block: 'start' }), 700);
   }
   requestAnimationFrame(frameLoop);
 
